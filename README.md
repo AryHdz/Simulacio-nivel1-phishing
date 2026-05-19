@@ -49,27 +49,6 @@ El **Nivel 1** es la primera línea de defensa. Sus tareas principales incluyen:
 
 ---
 
-## 🖥️ Vistas del Proyecto
-
-### 1. 🔐 Login del Analista SOC
-
-![Login del Analista SOC](./images/login.png)
-
-*Pantalla de acceso al laboratorio SOC Nivel 1.*
-
-**Usuarios de prueba disponibles:**
-- `ana.garcia`
-- `carlos.ruiz`
-- `admin`
-
----
-
-### 2. 📧 Bandeja de Entrada – Alerta Inicial
-
-![Correo de Phishing](./images/correo-phishing.png)
-
-*El analista Nivel 1 recibe un correo reportado como sospechoso por un usuario o detectado por el sistema.*
-
 **Detalles del correo:**
 | Campo | Valor |
 |-------|-------|
@@ -77,16 +56,6 @@ El **Nivel 1** es la primera línea de defensa. Sus tareas principales incluyen:
 | **Para** | finanzas@nexora.com |
 | **Asunto** | ALERTA DE SEGURIDAD: Cuenta bloqueada |
 | **Enlace** | http://nexora-verificacion.xyz/secure/login |
-
----
-
-### 3. ✅ Resultado del Triage
-
-![Resultado del Análisis](./images/resultado-analisis.png)
-
-*El analista Nivel 1 documenta los hallazgos y determina que el incidente debe escalarse al Nivel 2.*
-
-**Puntuación de riesgo:** 99/100 – **PHISHING CONFIRMADO**
 
 ---
 
