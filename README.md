@@ -49,16 +49,6 @@ El **Nivel 1** es la primera línea de defensa. Sus tareas principales incluyen:
 
 ---
 
-**Detalles del correo:**
-| Campo | Valor |
-|-------|-------|
-| **De** | Soporte Bancario Nexora <soporte@nexora-seguro.net> |
-| **Para** | finanzas@nexora.com |
-| **Asunto** | ALERTA DE SEGURIDAD: Cuenta bloqueada |
-| **Enlace** | http://nexora-verificacion.xyz/secure/login |
-
----
-
 ## 🔍 Indicadores Básicos de Phishing (Nivel 1)
 
 | # | Indicador | ¿Qué debe identificar el Nivel 1? |
