@@ -61,4 +61,3 @@ El **Nivel 1** es la primera línea de defensa. Sus tareas principales incluyen:
 
 ---
 
-## 📋 Flujo de Trabajo del SOC Nivel 1
