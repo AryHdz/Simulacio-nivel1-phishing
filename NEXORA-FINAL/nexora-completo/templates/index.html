@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Nexora: ciberseguridad, soporte técnico, software a medida y cloud para empresas que necesitan tecnología confiable y protegida.">
+  <title>Nexora | Tecnología, Ciberseguridad y Soporte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+  /* ============================================
+     NEXORA - ESTILOS PRINCIPALES (original)
+  ============================================ */
+  :root {
+    --dark:   #0A1628;
+    --dark2:  #0F1F3A;
+    --navy:   #0D2B5E;
+    --blue:   #1A6DB5;
+    --cyan:   #2AB8D4;
+    --green:  #3DAA3D;
+    --light:  #E8EDF5;
+    --muted:  #8FA5BC;
+    --card:   rgba(13, 43, 94, 0.25);
+    --border: rgba(26, 109, 181, 0.3);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--dark2); }
+  ::-webkit-scrollbar-thumb { background: var(--blue); border-radius: 6px; }
+  h1,h2,h3,h4 { font-weight: 700; letter-spacing: -0.02em; }
+  a { text-decoration: none; transition: all 0.2s ease; }
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+  .glass-card {
+    background: rgba(13,43,94,0.3);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+  }
+
+  /* --- NAVBAR --- */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .logo-link { display: flex; align-items: center; }
+  .logo-img { height: 64px; width: auto; object-fit: contain; border-radius: 12px; }
+  .nav-links { display: flex; gap: 40px; align-items: center; list-style: none; }
+  .nav-links a { font-weight: 500; color: var(--muted); font-size: 0.95rem; }
+  .nav-links a:hover { color: var(--cyan); }
+  .btn-outline-brand {
+    background: transparent;
+    border: 1.5px solid var(--blue);
+    padding: 8px 24px;
+    border-radius: 40px;
+    font-weight: 600;
+    color: var(--cyan);
+  }
+  .btn-outline-brand:hover {
+    background: rgba(26,109,181,0.15);
+    border-color: var(--cyan);
+    color: #fff;
+  }
+
+  /* --- BOTONES --- */
+  .btn-primary {
+    background: linear-gradient(95deg, var(--blue), var(--navy));
+    border: none;
+    padding: 14px 32px;
+    border-radius: 48px;
+    font-weight: 600;
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    box-shadow: 0 8px 20px rgba(26,109,181,0.3);
+    transition: all 0.25s ease;
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(26,109,181,0.45);
+    background: linear-gradient(95deg,#2080CC,#1A4A8A);
+  }
+  .btn-secondary {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    padding: 14px 32px;
+    border-radius: 48px;
+    font-weight: 500;
+    color: var(--light);
+    display: inline-block;
+    transition: all 0.2s ease;
+  }
+  .btn-secondary:hover {
+    background: rgba(26,109,181,0.12);
+    border-color: var(--cyan);
+    color: #fff;
+  }
+
+  /* --- HERO --- */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 64px 0 88px;
+  }
+  .hero-content { flex: 1.2; min-width: 280px; }
+  .hero-badge-line { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .tech-badge {
+    background: rgba(26,109,181,0.15);
+    padding: 6px 18px;
+    border-radius: 40px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: var(--cyan);
+    border: 1px solid rgba(42,184,212,0.35);
+  }
+  .hero-content h1 { font-size: 3.8rem; font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+  .hero-accent {
+    background: linear-gradient(120deg, var(--cyan), var(--green));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .hero-subhead {
+    font-size: 1.15rem;
+    color: var(--muted);
+    margin-bottom: 36px;
+    max-width: 88%;
+    border-left: 3px solid var(--green);
+    padding-left: 20px;
+    line-height: 1.7;
+  }
+  .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  /* --- SECCIONES --- */
+  .section { padding: 80px 0; }
+  .section--no-top-padding { padding-top: 0; }
+  .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg,#fff 30%,var(--cyan));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .section-sub {
+    text-align: center;
+    color: var(--muted);
+    max-width: 680px;
+    margin: 0 auto 56px auto;
+    font-size: 1.05rem;
+  }
+
+  /* --- TARJETAS --- */
+  .cards-grid { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; }
+  .service-card {
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    padding: 36px 28px;
+    flex: 1 1 240px;
+    max-width: 300px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border);
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .service-card.visible { opacity: 1; transform: translateY(0); transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.3s, box-shadow 0.3s; }
+  .service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--cyan);
+    box-shadow: 0 20px 40px -10px rgba(42,184,212,0.2);
+    background: rgba(13,43,94,0.5);
+  }
+  .service-icon {
+    font-size: 44px;
+    margin-bottom: 24px;
+    background: linear-gradient(135deg,var(--blue),var(--green));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .service-card h3 { font-size: 1.4rem; margin-bottom: 12px; color: #fff; }
+  .service-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
+
+  /* --- NOSOTROS --- */
+  .about-wrap { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+  .about-text { flex: 1; min-width: 280px; }
+  .about-text h2 { font-size: 2.2rem; margin-bottom: 16px; }
+  .about-text > p { color: var(--muted); margin-bottom: 12px; line-height: 1.7; }
+  .about-badge { margin-bottom: 16px; display: inline-block; }
+  .feature-list { margin-top: 24px; list-style: none; }
+  .feature-list li { margin-bottom: 16px; display: flex; align-items: center; gap: 14px; font-size: 0.97rem; }
+  .feature-list i { color: var(--green); font-size: 1.2rem; flex-shrink: 0; }
+  .btn-team { margin-top: 28px; display: inline-block; }
+  .about-stats { flex: 0.7; min-width: 220px; padding: 44px 32px; text-align: center; }
+  .stat-item { margin-bottom: 24px; }
+  .stat-number {
+    font-size: 3.2rem;
+    font-weight: 800;
+    background: linear-gradient(120deg,var(--cyan),var(--green));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .about-stats .stat-item > div:last-child { color: var(--muted); font-size: 0.9rem; }
+
+  /* --- TESTIMONIOS --- */
+  .testimonial-grid { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; }
+  .testimonial {
+    background: rgba(10,22,40,0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    padding: 32px;
+    flex: 1 1 280px;
+    max-width: 380px;
+    border: 1px solid var(--border);
+    transition: all 0.25s ease;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  .testimonial.visible { opacity: 1; transform: translateY(0); transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.25s, box-shadow 0.25s; }
+  .testimonial:hover { border-color: rgba(42,184,212,0.5); box-shadow: 0 12px 30px -8px rgba(26,109,181,0.2); }
+  .testimonial i.fa-quote-left { color: var(--cyan); font-size: 26px; margin-bottom: 18px; opacity: 0.6; display: block; }
+  .testimonial > p { color: #B8CAD8; margin-bottom: 24px; line-height: 1.65; }
+  .client-info { display: flex; align-items: center; gap: 14px; }
+  .client-info strong { color: #fff; font-size: 0.95rem; }
+  .client-info span { font-size: 0.82rem; color: var(--muted); }
+  .client-avatar {
+    background: linear-gradient(135deg,var(--blue),var(--navy));
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 0.85rem; color: white; flex-shrink: 0;
+    border: 2px solid rgba(42,184,212,0.3);
+  }
+
+  /* --- CTA --- */
+  .cta-section {
+    background: linear-gradient(125deg,#071428,#0D2B5E 60%,#0a1f3a);
+    border-radius: 48px;
+    padding: 72px 48px;
+    text-align: center;
+    margin: 40px 0 80px;
+    border: 1px solid rgba(42,184,212,0.35);
+    box-shadow: 0 24px 48px -12px rgba(0,0,0,0.6);
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle,rgba(61,170,61,0.08),transparent 70%);
+    top: -80px; right: -80px;
+    pointer-events: none;
+  }
+  .cta-section h2 { font-size: 2.3rem; margin-bottom: 14px; color: #fff; }
+  .cta-sub { color: var(--muted); margin-bottom: 36px; font-size: 1.05rem; }
+  .btn-cta {
+    background: linear-gradient(95deg,var(--cyan),var(--blue));
+    color: #fff;
+    padding: 15px 40px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-block;
+    transition: all 0.25s ease;
+    box-shadow: 0 8px 24px rgba(42,184,212,0.3);
+  }
+  .btn-cta:hover { transform: scale(1.04) translateY(-2px); box-shadow: 0 14px 32px rgba(42,184,212,0.45); color: #fff; }
+
+  /* --- FOOTER --- */
+  footer {
+    background: #050D1A;
+    border-top: 1px solid var(--border);
+    padding: 56px 0 24px;
+    border-radius: 40px 40px 0 0;
+    margin-top: 40px;
+  }
+  .footer-logo { height: 52px; width: auto; object-fit: contain; border-radius: 8px; }
+  .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; margin-bottom: 40px; }
+  .footer-col h4 { color: var(--cyan); margin-bottom: 18px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.5px; text-transform: uppercase; }
+  .footer-col p, .footer-col a { color: #7A9BAE; line-height: 2; font-size: 0.92rem; }
+  .footer-col a:hover { color: var(--cyan); }
+  .social-icons a {
+    background: rgba(26,109,181,0.15);
+    display: inline-flex; justify-content: center; align-items: center;
+    width: 38px; height: 38px;
+    border-radius: 50%; margin-right: 10px;
+    transition: all 0.2s; color: var(--cyan); border: 1px solid var(--border);
+  }
+  .social-icons a:hover { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .copyright { border-top: 1px solid rgba(26,109,181,0.2); padding-top: 28px; text-align: center; font-size: 0.82rem; color: #4A6880; }
+
+  /* --- MOBILE MENU --- */
+  .mobile-menu-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--cyan);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+  }
+  @media (max-width: 800px) {
+    .container { padding: 0 20px; }
+    .mobile-menu-btn { display: block; }
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+    }
+    .nav-links.open { display: flex; }
+    .navbar { flex-direction: row; }
+    .hero-content h1 { font-size: 2.4rem; }
+    .hero-subhead { max-width: 100%; }
+    .section-title { font-size: 1.9rem; }
+    .cta-section { padding: 44px 24px; }
+    .cta-section h2 { font-size: 1.8rem; }
+    .about-stats { width: 100%; flex: unset; }
+    .service-card, .testimonial { max-width: 100%; }
+  }
+
+  /* --- SCROLL TOP BTN --- */
+  .scroll-top-btn {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    background: linear-gradient(135deg,var(--blue),var(--cyan));
+    border: none; color: white;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    cursor: pointer; font-size: 1rem;
+    opacity: 0; transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 500;
+    box-shadow: 0 4px 16px rgba(42,184,212,0.3);
+  }
+  .scroll-top-btn.visible { opacity: 1; transform: translateY(0); }
+
+  /* --- MODAL GENÉRICO (Nexora) --- */
+  .nexora-modal {
+    position: fixed; inset: 0;
+    background: rgba(5,13,26,0.82);
+    backdrop-filter: blur(6px);
+    z-index: 800;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  .nexora-modal.visible { opacity: 1; }
+  .nexora-modal__box {
+    background: var(--dark2);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 40px 36px;
+    max-width: 440px; width: 90%;
+    text-align: center;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+  }
+  .nexora-modal.visible .nexora-modal__box { transform: translateY(0); }
+  .nexora-modal__icon { font-size: 2.5rem; color: var(--cyan); margin-bottom: 16px; }
+  .nexora-modal__title { font-size: 1.4rem; margin-bottom: 12px; }
+  .nexora-modal__body { color: var(--muted); line-height: 1.7; margin-bottom: 24px; }
+  .nexora-modal__note { display: block; margin-top: 12px; font-size: 0.8rem; color: #4A6880; }
+  .nexora-modal__close {
+    background: linear-gradient(95deg,var(--blue),var(--cyan));
+    border: none; color: white;
+    padding: 11px 32px; border-radius: 40px;
+    font-weight: 600; cursor: pointer;
+    font-family: 'Space Grotesk', sans-serif; font-size: 0.95rem;
+  }
+
+  /* ============================================
+     SOC MODAL — Estilos propios (no afectan el diseño base)
+  ============================================ */
+
+  /* Botón Portal SOC en navbar */
+  .soc-portal-btn {
+    cursor: pointer;
+    font-family: 'Space Grotesk', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+  .soc-portal-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--cyan);
+    animation: soc-dot-pulse 1.8s ease-in-out infinite;
+    flex-shrink: 0;
+  }
+  @keyframes soc-dot-pulse {
+    0%,100% { box-shadow: 0 0 0 0 rgba(42,184,212,0.6); }
+    50%      { box-shadow: 0 0 0 5px rgba(42,184,212,0); }
+  }
+
+  /* Overlay del modal */
+  #soc-modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0);
+    backdrop-filter: blur(0px);
+    z-index: 1000;
+    display: flex; align-items: center; justify-content: center;
+    pointer-events: none;
+    transition: background 0.35s ease, backdrop-filter 0.35s ease;
+  }
+  #soc-modal-overlay.open {
+    background: rgba(0,0,5,0.78);
+    backdrop-filter: blur(7px);
+    pointer-events: all;
+  }
+
+  /* Card del modal */
+  #soc-modal {
+    position: relative;
+    width: 420px; max-width: 95vw;
+    background: rgba(7,13,26,0.97);
+    border: 1px solid rgba(42,184,212,0.28);
+    border-radius: 22px;
+    padding: 44px 38px;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(0,0,0,0.65);
+    transform: translateY(30px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.4s cubic-bezier(0.16,1,0.3,1), opacity 0.35s ease;
+  }
+  #soc-modal-overlay.open #soc-modal {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+
+  /* Decorativos internos */
+  .soc-modal-bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(42,184,212,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(42,184,212,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+  }
+  .soc-modal-glow {
+    position: absolute;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(26,109,181,0.18) 0%, transparent 70%);
+    top: -80px; right: -60px;
+    pointer-events: none;
+  }
+  .soc-modal-scanner {
+    position: absolute; left: 0; right: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(42,184,212,0.5), transparent);
+    animation: soc-scan 3.5s linear infinite;
+    pointer-events: none;
+  }
+  @keyframes soc-scan { from { top: 0; } to { top: 100%; } }
+
+  /* Botón cerrar */
+  .soc-modal-close {
+    position: absolute; top: 16px; right: 16px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: var(--muted);
+    width: 32px; height: 32px;
+    border-radius: 50%; cursor: pointer; font-size: 0.8rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s; z-index: 10;
+  }
+  .soc-modal-close:hover { background: rgba(229,62,62,0.15); border-color: rgba(229,62,62,0.4); color: #FC8181; }
+
+  /* Contenido */
+  .soc-modal-inner { position: relative; z-index: 2; }
+
+  /* Header del modal */
+  .soc-modal-header { text-align: center; margin-bottom: 28px; }
+  .soc-modal-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 0.68rem; letter-spacing: 0.15em;
+    color: var(--cyan);
+    background: rgba(42,184,212,0.08);
+    border: 1px solid rgba(42,184,212,0.22);
+    padding: 5px 14px; border-radius: 20px; margin-bottom: 16px;
+  }
+  .soc-live-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--cyan); display: inline-block;
+    animation: soc-blink 1.5s ease-in-out infinite;
+  }
+  @keyframes soc-blink { 0%,100%{opacity:1} 50%{opacity:0.25} }
+  .soc-modal-header h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; color: var(--light); margin-bottom: 4px; }
+  .soc-modal-header h2 span { color: var(--cyan); }
+  .soc-modal-sub { font-size: 0.72rem; color: var(--muted); font-family: monospace; }
+
+  /* Alerta */
+  .soc-modal-alert {
+    display: none; align-items: center; gap: 10px;
+    background: rgba(229,62,62,0.1);
+    border: 1px solid rgba(229,62,62,0.3);
+    color: #FC8181;
+    padding: 10px 14px; border-radius: 10px;
+    font-size: 0.82rem; margin-bottom: 18px;
+  }
+
+  /* Inputs */
+  .soc-form-group { margin-bottom: 16px; }
+  .soc-form-group label {
+    display: block; font-size: 0.7rem;
+    letter-spacing: 0.09em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 7px; font-family: monospace;
+  }
+  .soc-input-wrap { position: relative; }
+  .soc-input-wrap > i {
+    position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+    color: var(--muted); font-size: 0.82rem; pointer-events: none; transition: color 0.2s;
+  }
+  .soc-input-wrap input {
+    width: 100%;
+    background: rgba(13,43,94,0.35);
+    border: 1px solid rgba(42,184,212,0.15);
+    border-radius: 10px;
+    padding: 12px 40px 12px 38px;
+    color: var(--light);
+    font-family: monospace; font-size: 0.88rem;
+    outline: none; transition: all 0.2s;
+  }
+  .soc-input-wrap input:focus {
+    border-color: var(--cyan);
+    background: rgba(13,43,94,0.55);
+    box-shadow: 0 0 0 3px rgba(42,184,212,0.1);
+  }
+  .soc-input-wrap input::placeholder { color: var(--muted); opacity: 0.55; }
+  .soc-eye {
+    position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+    cursor: pointer; color: var(--muted); font-size: 0.82rem; transition: color 0.2s;
+  }
+  .soc-eye:hover { color: var(--cyan); }
+
+  /* Botón login SOC */
+  .soc-btn-login {
+    width: 100%; margin-top: 6px; padding: 13px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    border: none; border-radius: 10px; color: white;
+    font-family: 'Space Grotesk', sans-serif; font-size: 0.93rem; font-weight: 600;
+    cursor: pointer; transition: all 0.2s; letter-spacing: 0.02em;
+  }
+  .soc-btn-login:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(42,184,212,0.3); }
+  .soc-btn-login .soc-btn-loader { display: none; }
+  .soc-btn-login.loading .soc-btn-text { display: none; }
+  .soc-btn-login.loading .soc-btn-loader { display: inline; }
+
+  /* Usuarios demo */
+  .soc-demo-users {
+    margin-top: 20px;
+    background: rgba(13,43,94,0.3);
+    border: 1px solid rgba(42,184,212,0.1);
+    border-radius: 10px; padding: 12px;
+  }
+  .soc-demo-title { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan); margin-bottom: 8px; font-family: monospace; }
+  .soc-demo-row {
+    display: flex; justify-content: space-between;
+    font-size: 0.72rem; font-family: monospace;
+    color: var(--muted); padding: 5px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    cursor: pointer; transition: color 0.15s;
+  }
+  .soc-demo-row:last-child { border: none; }
+  .soc-demo-row:hover { color: var(--light); }
+  .soc-demo-row span:last-child { color: rgba(42,184,212,0.5); }
+  .demo-pass-dots { letter-spacing: 0.15em; color: rgba(42,184,212,0.35) !important; font-size: 0.85rem; }
+
+  /* Banner flotante SOC */
+  .soc-floating-banner {
+    position: fixed; bottom: 80px; right: 28px;
+    background: rgba(7,13,26,0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(42,184,212,0.35);
+    border-radius: 14px; padding: 14px 18px;
+    display: flex; align-items: center; gap: 12px;
+    z-index: 900; cursor: pointer;
+    transition: all 0.35s cubic-bezier(0.16,1,0.3,1);
+    transform: translateX(130px); opacity: 0;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    font-family: 'Space Grotesk', sans-serif; color: var(--light);
+    text-align: left;
+  }
+  .soc-floating-banner.visible { transform: translateX(0); opacity: 1; }
+  .soc-floating-banner:hover { border-color: var(--cyan); box-shadow: 0 8px 32px rgba(42,184,212,0.2); transform: translateY(-2px); }
+  .soc-banner-icon {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem; color: white; flex-shrink: 0;
+  }
+  .soc-banner-title { font-size: 0.82rem; font-weight: 700; }
+  .soc-banner-sub { font-size: 0.7rem; color: var(--muted); }
+  .soc-banner-arrow { color: var(--cyan); font-size: 0.8rem; }
+  .soc-banner-close-btn { color: var(--muted); font-size: 0.75rem; padding: 2px 4px; transition: color 0.2s; }
+  .soc-banner-close-btn:hover { color: var(--light); }
+
+  /* Panel SOC (panel.html embebido) */
+  #soc-panel-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: var(--dark);
+    z-index: 2000;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #soc-panel-overlay.open { display: flex; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     SITIO WEB CORPORATIVO (diseño original)
+═══════════════════════════════════════ -->
+<div class="container">
+  <nav class="navbar" aria-label="Navegación principal">
+    <a href="#" class="logo-link">
+      <img src="logo.png" alt="Nexora Soluciones Tecnológicas" class="logo-img"
+           onerror="this.style.display='none'">
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#testimonios">Clientes</a></li>
+      <li>
+        <button onclick="openSOCModal()" class="btn-outline-brand soc-portal-btn"
+                aria-haspopup="dialog">
+          <span class="soc-portal-dot" aria-hidden="true"></span>
+          Portal SOC
+          <i class="fas fa-shield-halved" aria-hidden="true"></i>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge-line">
+        <span class="tech-badge">
+          <i class="fas fa-shield-halved" aria-hidden="true"></i>
+          Seguridad, tecnología y soporte — todo en uno
+        </span>
+      </div>
+      <h1>Protegemos y potenciamos tu empresa <span class="hero-accent">digital</span></h1>
+      <p class="hero-subhead">En Nexora combinamos ciberseguridad avanzada, soporte técnico confiable, desarrollo de software y soluciones en la nube para que tu negocio opere sin interrupciones.</p>
+      <div class="hero-buttons">
+        <a href="#servicios" class="btn-primary">Explorar soluciones <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <a href="#contacto" class="btn-secondary">Contáctanos →</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section id="servicios" class="section">
+  <div class="container">
+    <h2 class="section-title">Nuestros servicios</h2>
+    <p class="section-sub">Ciberseguridad, soporte técnico, desarrollo y nube — todo lo que tu empresa necesita para crecer segura.</p>
+    <div class="cards-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+        <h3>Ciberseguridad</h3>
+        <p>Protección de redes, auditorías de seguridad, respuesta ante incidentes y cumplimiento normativo para blindar tu empresa.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-headset" aria-hidden="true"></i></div>
+        <h3>Soporte Técnico</h3>
+        <p>Mesa de ayuda 24/7, mantenimiento preventivo y correctivo, gestión de infraestructura y atención remota o en sitio.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+        <h3>Software a medida</h3>
+        <p>Aplicaciones web, móviles y backend robusto. Tecnología de punta con arquitectura escalable y segura desde el diseño.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></div>
+        <h3>Cloud & DevOps</h3>
+        <p>Migración a la nube, CI/CD, infraestructura como código. Eficiencia, disponibilidad y seguridad al máximo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="section section--no-top-padding">
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-text">
+        <span class="tech-badge about-badge"><i class="fas fa-users" aria-hidden="true"></i> Quiénes somos</span>
+        <h2>Somos Nexora: <span class="hero-accent">tecnología con propósito</span></h2>
+        <p>Nacimos para que las empresas operen con confianza en el mundo digital. Combinamos experiencia en ciberseguridad, soporte técnico especializado y desarrollo de software para ofrecer soluciones completas y confiables.</p>
+        <ul class="feature-list">
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> +35 proyectos exitosos en 4 países</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> Equipo certificado en ciberseguridad, AWS y Azure</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> 98% de satisfacción de clientes</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> Soporte técnico 24/7 y respuesta ante incidentes</li>
+        </ul>
+        <a href="#!" class="btn-primary btn-team">Conoce nuestro equipo →</a>
+      </div>
+      <div class="about-stats glass-card">
+        <div class="stat-item">
+          <div class="stat-number">5+</div>
+          <div>años de innovación</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">120+</div>
+          <div>soluciones entregadas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">94%</div>
+          <div>clientes recurrentes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonios" class="section">
+  <div class="container">
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <p class="section-sub">Empresas que confiaron en Nexora para operar con seguridad y sin interrupciones.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"Tras un intento de ataque a nuestra red, Nexora respondió en minutos. Su equipo de ciberseguridad nos protegió y reforzó toda nuestra infraestructura. Hoy operamos sin miedo."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">MC</div>
+          <div><strong>Mariana Castro</strong><br><span>Directora de TI, TechGroup</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"El soporte técnico de Nexora es excepcional. Disponibles 24/7, resuelven cualquier problema con rapidez y profesionalismo. Nunca hemos tenido más de una hora de inactividad."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">JR</div>
+          <div><strong>Javier Ríos</strong><br><span>CEO, LogiSmart</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"Nexora migró nuestra infraestructura a la nube y a la vez implementó un esquema de seguridad robusto. Ahora tenemos escalabilidad y tranquilidad al mismo tiempo."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">LD</div>
+          <div><strong>Laura Duarte</strong><br><span>CTO, FinConnect</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container" id="contacto">
+  <div class="cta-section">
+    <h2>¿Tu empresa está realmente protegida?</h2>
+    <p class="cta-sub">Hablemos sobre tus riesgos y necesidades. Diseñamos juntos una estrategia de seguridad y soporte a la medida de tu negocio.</p>
+    <a href="#!" class="btn-cta">Solicitar diagnóstico gratuito <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+  </div>
+</div>
+
+<footer aria-label="Pie de página">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="logo-footer.png" alt="Nexora Soluciones Tecnológicas" class="footer-logo"
+             onerror="this.style.display='none'">
+        <p class="footer-tagline">Seguridad, soporte y tecnología para que tu empresa opere sin interrupciones.</p>
+        <div class="social-icons">
+          <a href="#!" aria-label="LinkedIn de Nexora"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="Twitter de Nexora"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="Instagram de Nexora"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="GitHub de Nexora"><i class="fab fa-github" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explora</h4>
+        <p><a href="#">Inicio</a></p>
+        <p><a href="#servicios">Servicios</a></p>
+        <p><a href="#nosotros">Nosotros</a></p>
+        <p><a href="#testimonios">Clientes</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <p><a href="#!">Privacidad</a></p>
+        <p><a href="#!">Términos</a></p>
+        <p><a href="#!">Cookies</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> hola@nexora.com</p>
+        <p><i class="fas fa-phone-alt" aria-hidden="true"></i> +52 55 1234 5678</p>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Ciudad de México / Madrid</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Nexora Soluciones Tecnológicas — Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════
+     MODAL SOC — Login (sin servidor)
+═══════════════════════════════════════ -->
+<div id="soc-modal-overlay" role="dialog" aria-modal="true" aria-label="Portal SOC Lab">
+  <div id="soc-modal">
+    <div class="soc-modal-bg-grid" aria-hidden="true"></div>
+    <div class="soc-modal-glow"    aria-hidden="true"></div>
+    <div class="soc-modal-scanner" aria-hidden="true"></div>
+    <button class="soc-modal-close" onclick="closeSOCModal()" aria-label="Cerrar">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+    <div class="soc-modal-inner">
+      <div class="soc-modal-header">
+        <div class="soc-modal-badge">
+          <span class="soc-live-dot" aria-hidden="true"></span>SOC LAB · NIVEL 1
+        </div>
+        <h2>Nexora <span>SOC</span></h2>
+        <p class="soc-modal-sub">// Sistema Operativo de Seguridad</p>
+      </div>
+      <div class="soc-modal-alert" id="soc-alert" role="alert">
+        <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
+        <span id="soc-alert-msg"></span>
+      </div>
+      <div class="soc-form-group">
+        <label for="soc-username">Identificador de analista</label>
+        <div class="soc-input-wrap">
+          <i class="fas fa-user" aria-hidden="true"></i>
+          <input type="text" id="soc-username" placeholder="usuario"
+                 autocomplete="username" spellcheck="false">
+        </div>
+      </div>
+      <div class="soc-form-group">
+        <label for="soc-password">Contraseña de acceso</label>
+        <div class="soc-input-wrap">
+          <i class="fas fa-lock" aria-hidden="true"></i>
+          <input type="password" id="soc-password" placeholder="••••••••"
+                 autocomplete="current-password">
+          <span class="soc-eye" onclick="socTogglePass()" role="button"
+                aria-label="Mostrar/ocultar contraseña">
+            <i class="fas fa-eye" id="soc-eye-icon" aria-hidden="true"></i>
+          </span>
+        </div>
+      </div>
+      <button class="soc-btn-login" id="soc-btn-login" onclick="socDoLogin()">
+        <span class="soc-btn-text">
+          <i class="fas fa-shield-halved" aria-hidden="true"></i> Iniciar sesión
+        </span>
+        <span class="soc-btn-loader" aria-hidden="true">
+          <i class="fas fa-circle-notch fa-spin"></i> Verificando...
+        </span>
+      </button>
+      <div class="soc-demo-users">
+        <div class="soc-demo-title">👥 Usuarios de laboratorio — clic para acceder</div>
+        <div class="soc-demo-row" onclick="socFill('ana.garcia','Nexora2026!')" tabindex="0" role="button">
+          <span><i class="fas fa-user-shield" style="margin-right:6px;font-size:0.65rem"></i>Analista SOC</span>
+          <span class="demo-pass-dots">••••••••••</span>
+        </div>
+        <div class="soc-demo-row" onclick="socFill('carlos.ruiz','SecurePass#1')" tabindex="0" role="button">
+          <span><i class="fas fa-user-cog" style="margin-right:6px;font-size:0.65rem"></i>Ing. Blue Team</span>
+          <span class="demo-pass-dots">••••••••••</span>
+        </div>
+        <div class="soc-demo-row" onclick="socFill('admin','Admin123!')" tabindex="0" role="button">
+          <span><i class="fas fa-user-tie" style="margin-right:6px;font-size:0.65rem"></i>SOC Manager</span>
+          <span class="demo-pass-dots">••••••••••</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Banner flotante -->
+<button class="soc-floating-banner" id="soc-banner" onclick="openSOCModal()"
+        aria-label="Abrir portal SOC Lab">
+  <div class="soc-banner-icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></div>
+  <div class="soc-banner-text">
+    <div class="soc-banner-title">Portal SOC Lab</div>
+    <div class="soc-banner-sub">Laboratorio de ciberseguridad →</div>
+  </div>
+  <i class="fas fa-arrow-right soc-banner-arrow" aria-hidden="true"></i>
+  <span class="soc-banner-close-btn" id="soc-banner-x" aria-label="Cerrar banner">
+    <i class="fas fa-times" aria-hidden="true"></i>
+  </span>
+</button>
+
+
+<!-- ═══════════════════════════════════════
+     PANEL SOC — Se muestra tras login
+     (reemplaza la pantalla, sin cambiar URL)
+═══════════════════════════════════════ -->
+<div id="soc-panel-overlay">
+  <!-- Topbar -->
+  <div style="height:58px;background:rgba(5,10,20,0.98);border-bottom:1px solid rgba(42,184,212,0.18);display:flex;align-items:center;justify-content:space-between;padding:0 24px;flex-shrink:0">
+    <div style="display:flex;align-items:center;gap:16px">
+      <span style="font-size:1.05rem;font-weight:700;color:var(--light)">Nexora <span style="color:var(--cyan)">SOC</span></span>
+      <span style="width:1px;height:22px;background:rgba(42,184,212,0.2);display:inline-block"></span>
+      <span style="font-family:monospace;font-size:0.7rem;color:var(--muted);letter-spacing:0.08em">
+        <span id="panel-status-dot" style="display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px;animation:soc-blink 2s infinite"></span>
+        Panel del Analista
+      </span>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div style="display:flex;align-items:center;gap:10px;background:rgba(13,43,94,0.4);border:1px solid rgba(42,184,212,0.18);border-radius:20px;padding:6px 14px 6px 6px">
+        <div id="panel-avatar" style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700">??</div>
+        <div>
+          <div id="panel-nombre" style="font-size:0.82rem;font-weight:600;color:var(--light)">—</div>
+          <div id="panel-rol" style="font-size:0.68rem;color:var(--muted);font-family:monospace">—</div>
+        </div>
+      </div>
+      <button onclick="socLogout()" style="background:transparent;border:1px solid rgba(229,62,62,0.35);color:rgba(229,62,62,0.75);padding:7px 14px;border-radius:8px;font-size:0.8rem;cursor:pointer;font-family:'Space Grotesk',sans-serif;transition:all 0.2s" onmouseover="this.style.background='rgba(229,62,62,0.1)'" onmouseout="this.style.background='transparent'">
+        <i class="fas fa-sign-out-alt"></i> Salir
+      </button>
+    </div>
+  </div>
+
+  <!-- Layout: sidebar + contenido -->
+  <div style="display:grid;grid-template-columns:270px 1fr;flex:1;overflow:hidden">
+
+    <!-- Sidebar -->
+    <div style="background:rgba(10,18,34,0.98);border-right:1px solid rgba(42,184,212,0.15);overflow-y:auto">
+      <div style="padding:18px 18px 12px;border-bottom:1px solid rgba(42,184,212,0.1)">
+        <div style="font-family:monospace;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px">Bandeja de entrada</div>
+        <div style="font-size:1.05rem;font-weight:700">Mensajes: <span style="color:var(--cyan)">1</span></div>
+      </div>
+      <div style="padding:12px">
+        <!-- Ítem de email -->
+        <div onclick="abrirEmail()" id="inbox-item"
+             style="background:rgba(13,43,94,0.25);border:1px solid rgba(26,109,181,0.3);border-radius:12px;padding:14px;cursor:pointer;transition:all 0.2s;position:relative;overflow:hidden;border-left:3px solid var(--cyan)">
+          <div style="font-size:0.82rem;font-weight:600;color:var(--light);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Soporte Bancario Nexora</div>
+          <div style="font-size:0.76rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px">⚠️ ALERTA DE SEGURIDAD...</div>
+          <div style="font-size:0.67rem;font-family:monospace;color:rgba(107,130,153,0.7)">2026-05-02 05:58</div>
+          <div style="display:inline-flex;align-items:center;gap:4px;font-size:0.64rem;background:rgba(214,158,46,0.12);border:1px solid rgba(214,158,46,0.3);color:#ECC94B;padding:2px 8px;border-radius:10px;margin-top:6px">
+            <i class="fas fa-exclamation-triangle"></i> Revisar
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Área principal del panel -->
+    <div style="display:flex;flex-direction:column;overflow:hidden">
+
+      <!-- Estado vacío -->
+      <div id="panel-empty" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted)">
+        <i class="fas fa-inbox" style="font-size:2.8rem;color:rgba(42,184,212,0.2)"></i>
+        <p style="font-family:monospace;font-size:0.82rem">// Selecciona un mensaje para analizarlo</p>
+      </div>
+
+      <!-- Visor de email -->
+      <div id="panel-email" style="flex:1;display:none;flex-direction:column;overflow:hidden">
+
+        <!-- Cabecera del email -->
+        <div style="padding:22px 26px 16px;border-bottom:1px solid rgba(42,184,212,0.12);background:rgba(10,18,34,0.5);flex-shrink:0">
+          <div style="font-size:1.1rem;font-weight:700;margin-bottom:12px">⚠️ ALERTA DE SEGURIDAD: Cuenta bloqueada por actividades sospechosas</div>
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:0.82rem">
+            <span style="font-family:monospace;font-size:0.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;padding-top:1px">De</span>
+            <span style="color:#FC8181;font-family:monospace;font-size:0.8rem">Soporte Bancario Nexora &lt;soporte@nexora-seguro.net&gt; ⚠️</span>
+            <span style="font-family:monospace;font-size:0.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;padding-top:1px">Para</span>
+            <span>finanzas@nexora.com</span>
+            <span style="font-family:monospace;font-size:0.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;padding-top:1px">Fecha</span>
+            <span>2026-05-02 05:58</span>
+          </div>
+        </div>
+
+        <!-- Cuerpo del email (simulación visual) -->
+        <div style="flex:1;overflow-y:auto;padding:22px 26px">
+          <div style="background:white;color:#1a1a1a;border-radius:12px;padding:30px;max-width:660px;box-shadow:0 4px 24px rgba(0,0,0,0.35);font-family:Arial,sans-serif;font-size:0.91rem;line-height:1.7">
+            <!-- Encabezado visual de la empresa -->
+            <div style="display:flex;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid #e0e0e0;margin-bottom:18px">
+              <div style="width:54px;height:54px;background:linear-gradient(135deg,#0D2B5E,#1A6DB5);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:1.3rem">N</div>
+              <div>
+                <div style="font-size:1.1rem;font-weight:700;color:#0D2B5E;letter-spacing:-0.02em">NEXORA</div>
+                <div style="font-size:0.62rem;letter-spacing:0.12em;color:#1A6DB5;text-transform:uppercase">Soluciones Tecnológicas</div>
+              </div>
+            </div>
+            <div style="font-size:0.81rem;color:#555;margin-bottom:4px"><strong>De:</strong> Soporte Bancrio Nexora &lt;soporte@nexora-seguro.net&gt;</div>
+            <div style="font-size:0.81rem;color:#555;margin-bottom:4px"><strong>Para:</strong> finanzas@nexora.com</div>
+            <div style="font-size:0.81rem;color:#555;margin-bottom:12px"><strong>Asunto:</strong> ⚠️ ALERTA DE SEGURIDAD: Cuenta bloqueada por actividades sospechosas</div>
+            <hr style="border:none;border-top:1px solid #eee;margin-bottom:14px">
+            <p>Estimado equipo de finanzas,</p>
+            <p>Hemos detectado 3 intentos de acceso no autorizados a su cuenta bancaria corporativa. Por seguridad, la cuenta ha sido <strong>SUSPENDIDA</strong> temporalmente.</p>
+            <p style="color:#1A6DB5;font-weight:700;font-size:0.91rem;text-transform:uppercase;letter-spacing:0.05em">PARA REACTIVAR SU CUENTA EN LAS PRÓXIMAS 2 HORAS:</p>
+            <ol style="padding-left:20px;margin-bottom:14px">
+              <li style="margin-bottom:6px">Haga clic en el siguiente enlace:
+                <a onclick="urlWarning(event)" style="color:#1A6DB5;cursor:pointer;text-decoration:underline">
+                  http://nexora-verificacion.xyz/secure/login
+                </a>
+              </li>
+              <li style="margin-bottom:6px">Confirme sus credenciales de acceso</li>
+              <li>Valide su token de seguridad</li>
+            </ol>
+            <p>Si no completa este proceso en 2 horas, su cuenta quedará permanentemente bloqueada y se reportará a la unidad de fraudes financieros.</p>
+            <p>Atentamente,</p>
+            <p style="color:#1A6DB5;font-weight:600">Soporte Bancario Nexora</p>
+            <div style="display:flex;align-items:center;gap:12px;margin-top:10px;padding-top:10px;border-top:1px solid #eee;font-size:0.81rem;color:#555">
+              <span>+34 987 654 321</span><span>|</span>
+              <span style="color:#1A6DB5">www.nexora.com</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botón abrir análisis -->
+        <div style="padding:14px 26px;flex-shrink:0">
+          <button onclick="toggleAnalysis()" id="btn-analisis"
+                  style="display:flex;align-items:center;gap:8px;padding:10px 20px;background:rgba(42,184,212,0.08);border:1px solid rgba(42,184,212,0.28);color:var(--cyan);border-radius:8px;cursor:pointer;font-size:0.82rem;font-family:'Space Grotesk',sans-serif;font-weight:600;transition:all 0.2s"
+                  onmouseover="this.style.background='rgba(42,184,212,0.15)'" onmouseout="this.style.background='rgba(42,184,212,0.08)'">
+            <i class="fas fa-microscope"></i>
+            <span id="btn-analisis-label">Abrir herramienta de análisis</span>
+          </button>
+        </div>
+
+        <!-- Panel de análisis -->
+        <div id="panel-analisis"
+             style="border-top:1px solid rgba(42,184,212,0.15);background:rgba(3,7,15,0.97);max-height:0;overflow:hidden;transition:max-height 0.5s ease;flex-shrink:0">
+          <div style="padding:20px 26px 24px">
+
+            <!-- Título terminal -->
+            <div style="font-family:monospace;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px;display:flex;align-items:center;gap:8px">
+              <i class="fas fa-terminal"></i> DETECTOR DE PHISHING — Motor de análisis Python v2.1
+            </div>
+
+            <!-- Clasificación manual -->
+            <p style="font-size:0.85rem;font-weight:600;margin-bottom:10px;color:var(--light)">
+              ¿Cómo clasificas este mensaje?
+            </p>
+            <div style="display:flex;gap:10px;margin-bottom:18px">
+              <div id="btn-phishing" onclick="selectClasif(true)"
+                   style="flex:1;padding:11px;border-radius:10px;border:1px solid rgba(229,62,62,0.35);background:rgba(13,43,94,0.3);cursor:pointer;text-align:center;font-size:0.84rem;font-weight:600;color:#FC8181;transition:all 0.2s">
+                <i class="fas fa-skull-crossbones"></i> Phishing / Malicioso
+              </div>
+              <div id="btn-legit" onclick="selectClasif(false)"
+                   style="flex:1;padding:11px;border-radius:10px;border:1px solid rgba(61,170,61,0.3);background:rgba(13,43,94,0.3);cursor:pointer;text-align:center;font-size:0.84rem;font-weight:600;color:#68D391;transition:all 0.2s">
+                <i class="fas fa-check-circle"></i> Mensaje legítimo
+              </div>
+            </div>
+
+            <!-- Terminal Python -->
+            <div style="background:#0a0a0a;border:1px solid rgba(42,184,212,0.2);border-radius:12px;overflow:hidden;margin-bottom:16px">
+              <!-- Barra de título de terminal -->
+              <div style="background:#111;padding:8px 14px;display:flex;align-items:center;gap:8px;border-bottom:1px solid rgba(255,255,255,0.05)">
+                <span style="width:11px;height:11px;border-radius:50%;background:#FF5F57;display:inline-block"></span>
+                <span style="width:11px;height:11px;border-radius:50%;background:#FFBD2E;display:inline-block"></span>
+                <span style="width:11px;height:11px;border-radius:50%;background:#28C840;display:inline-block"></span>
+                <span style="font-family:monospace;font-size:0.7rem;color:#555;margin-left:8px">detector_phishing.py — Python 3.11</span>
+              </div>
+              <!-- Output del terminal -->
+              <div id="py-terminal"
+                   style="font-family:'Courier New',monospace;font-size:0.78rem;line-height:1.7;padding:14px 16px;min-height:80px;max-height:320px;overflow-y:auto;color:#c8c8c8">
+                <span style="color:#555">$ python detector_phishing.py</span><br>
+                <span style="color:#2AB8D4">🛡️  SISTEMA AVANZADO DE DETECCIÓN DE PHISHING</span><br>
+                <span style="color:#555">══════════════════════════════════════════════════════════════════════</span><br>
+                <span id="py-output"></span>
+                <span id="py-cursor" style="display:inline-block;width:8px;height:14px;background:#2AB8D4;animation:cur-blink 1s step-end infinite;vertical-align:middle;margin-left:2px"></span>
+              </div>
+            </div>
+
+            <!-- Botón ejecutar -->
+            <div style="display:flex;gap:10px;align-items:center">
+              <button id="btn-ejecutar" onclick="ejecutarDetector()"
+                      style="background:linear-gradient(135deg,#1a4a1a,#276749);border:1px solid rgba(61,170,61,0.4);color:#68D391;padding:10px 22px;border-radius:9px;font-family:monospace;font-size:0.82rem;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:8px;transition:all 0.2s"
+                      onmouseover="this.style.background='linear-gradient(135deg,#276749,#3DAA3D)';this.style.color='#fff'"
+                      onmouseout="this.style.background='linear-gradient(135deg,#1a4a1a,#276749)';this.style.color='#68D391'">
+                <i class="fas fa-play"></i> Ejecutar análisis automático
+              </button>
+              <button onclick="enviarAnalisis()"
+                      style="background:linear-gradient(135deg,var(--navy),var(--blue));border:1px solid rgba(42,184,212,0.3);color:var(--light);padding:10px 22px;border-radius:9px;font-family:'Space Grotesk',sans-serif;font-size:0.84rem;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:8px;transition:all 0.2s"
+                      onmouseover="this.style.background='linear-gradient(135deg,var(--blue),var(--cyan))'" onmouseout="this.style.background='linear-gradient(135deg,var(--navy),var(--blue))'">
+                <i class="fas fa-paper-plane"></i> Enviar clasificación
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de resultado -->
+<div id="resultado-overlay"
+     style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);backdrop-filter:blur(4px);z-index:3000;align-items:center;justify-content:center">
+  <div style="background:var(--dark2);border:1px solid rgba(42,184,212,0.25);border-radius:20px;padding:38px;max-width:540px;width:90%;animation:soc-modal-in 0.35s cubic-bezier(0.16,1,0.3,1)">
+    <div style="text-align:center;margin-bottom:20px">
+      <div id="res-icon" style="font-size:2.8rem;margin-bottom:10px">🎯</div>
+      <div id="res-titulo" style="font-size:1.25rem;font-weight:700;margin-bottom:6px">—</div>
+      <div id="res-score" style="font-size:2.4rem;font-weight:800;font-family:monospace;color:var(--cyan)">—</div>
+      <div style="font-size:0.72rem;color:var(--muted);font-family:monospace">PUNTUACIÓN DEL ANÁLISIS</div>
+    </div>
+    <div id="res-explicacion" style="background:rgba(13,43,94,0.4);border:1px solid rgba(42,184,212,0.15);border-radius:12px;padding:14px;font-size:0.84rem;line-height:1.65;color:var(--light);margin-bottom:18px"></div>
+    <div style="margin-bottom:22px">
+      <div style="font-size:0.68rem;font-family:monospace;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:10px">Indicadores reales del mensaje:</div>
+      <div id="res-indicadores"></div>
+    </div>
+    <button onclick="cerrarResultado()"
+            style="width:100%;padding:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));border:none;border-radius:10px;color:white;font-size:0.9rem;font-weight:600;cursor:pointer;font-family:'Space Grotesk',sans-serif">
+      <i class="fas fa-redo"></i> Repetir ejercicio
+    </button>
+  </div>
+</div>
+
+<!-- Tooltip URL maliciosa -->
+<div id="url-tooltip"
+     style="display:none;position:fixed;background:#111;border:1px solid rgba(229,62,62,0.5);border-radius:8px;padding:8px 12px;font-size:0.74rem;color:#FC8181;font-family:monospace;z-index:9999;pointer-events:none;max-width:290px;line-height:1.5">
+  ⛔ URL SOSPECHOSA — No hacer clic en entorno real<br>
+  <span style="color:#A0AEC0">nexora-verificacion.xyz ≠ nexora.com</span>
+</div>
+
+<style>
+@keyframes soc-modal-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes cur-blink {
+  0%,100% { opacity: 1; } 50% { opacity: 0; }
+}
+</style>
+
+<!-- ═══════════════════════════════════════
+     JAVASCRIPT — Todo en uno
+═══════════════════════════════════════ -->
+<script>
+/* ── BASE DE DATOS LOCAL (sin servidor) ── */
+var USERS = {
+  'ana.garcia':  { pass:'Nexora2026!',   nombre:'Ana García',    rol:'Analista SOC',        avatar:'AG' },
+  'carlos.ruiz': { pass:'SecurePass#1',  nombre:'Carlos Ruiz',   rol:'Ingeniero Blue Team', avatar:'CR' },
+  'admin':       { pass:'Admin123!',     nombre:'Administrador', rol:'SOC Manager',         avatar:'AD' }
+};
+
+var IOC_REALES = [
+  'Dominio del remitente no coincide: soporte@nexora-seguro.net (el real es nexora.com)',
+  'URL sospechosa con dominio diferente: nexora-verificacion.xyz ≠ nexora.com',
+  'Urgencia artificial: "en las próximas 2 HORAS"',
+  'Amenaza grave: "bloqueada permanentemente y reportada a fraudes financieros"',
+  'Solicita credenciales a través de un enlace externo',
+  'Typosquatting: "nexora-seguro.net" en lugar de "nexora.com"',
+  'Teléfono español (+34) incongruente con empresa mexicana'
+];
+var IOC_FALSOS = [
+  'El mensaje tiene formato HTML',
+  'El mensaje fue enviado en horario matutino',
+  'El remitente usa un nombre corporativo conocido'
+];
+
+var sesion      = null;
+var clasifActual = null;
+var analisisOpen = false;
+
+/* ── SOC MODAL ── */
+function openSOCModal() {
+  document.getElementById('soc-modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(function() { document.getElementById('soc-username').focus(); }, 300);
+}
+function closeSOCModal() {
+  document.getElementById('soc-modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+  document.getElementById('soc-alert').style.display = 'none';
+  document.getElementById('soc-username').value = '';
+  document.getElementById('soc-password').value = '';
+  var btn = document.getElementById('soc-btn-login');
+  btn.classList.remove('loading','success');
+  btn.style.background = '';
+  btn.querySelector('.soc-btn-text').innerHTML =
+    '<i class="fas fa-shield-halved"></i> Iniciar sesión';
+}
+document.getElementById('soc-modal-overlay').addEventListener('click', function(e) {
+  if (e.target === this) closeSOCModal();
+});
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape' &&
+      document.getElementById('soc-modal-overlay').classList.contains('open'))
+    closeSOCModal();
+});
+['soc-username','soc-password'].forEach(function(id) {
+  document.getElementById(id).addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') socDoLogin();
+  });
+});
+
+function socDoLogin() {
+  var btn     = document.getElementById('soc-btn-login');
+  var alertEl = document.getElementById('soc-alert');
+  var user    = document.getElementById('soc-username').value.trim().toLowerCase();
+  var pass    = document.getElementById('soc-password').value;
+
+  if (!user || !pass) {
+    document.getElementById('soc-alert-msg').textContent = 'Ingresa usuario y contraseña.';
+    alertEl.style.display = 'flex'; return;
+  }
+
+  btn.classList.add('loading');
+  alertEl.style.display = 'none';
+
+  /* Simular pequeña demora de "autenticación" */
+  setTimeout(function() {
+    var u = USERS[user];
+    if (!u || u.pass !== pass) {
+      document.getElementById('soc-alert-msg').textContent = 'Credenciales incorrectas.';
+      alertEl.style.display = 'flex';
+      btn.classList.remove('loading');
+      return;
+    }
+    /* Login correcto */
+    sesion = { username: user, nombre: u.nombre, rol: u.rol, avatar: u.avatar };
+    btn.classList.remove('loading');
+    btn.style.background = 'linear-gradient(135deg,#276749,#3DAA3D)';
+    btn.querySelector('.soc-btn-text').innerHTML =
+      '<i class="fas fa-check"></i> Acceso concedido';
+
+    setTimeout(function() {
+      closeSOCModal();
+      abrirPanel();
+    }, 800);
+  }, 700);
+}
+
+function socTogglePass() {
+  var i = document.getElementById('soc-password');
+  var e = document.getElementById('soc-eye-icon');
+  i.type = i.type === 'password' ? 'text' : 'password';
+  e.className = i.type === 'password' ? 'fas fa-eye' : 'fas fa-eye-slash';
+}
+function socFill(u, p) {
+  document.getElementById('soc-username').value = u;
+  document.getElementById('soc-password').value = p;
+  document.getElementById('soc-username').focus();
+}
+
+/* ── PANEL SOC ── */
+function abrirPanel() {
+  document.getElementById('soc-panel-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  document.getElementById('panel-avatar').textContent  = sesion.avatar;
+  document.getElementById('panel-nombre').textContent  = sesion.nombre;
+  document.getElementById('panel-rol').textContent     = sesion.rol;
+}
+function socLogout() {
+  sesion = null;
+  clasifActual = null;
+  analisisOpen = false;
+  document.getElementById('soc-panel-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+  /* Resetear estado */
+  document.getElementById('panel-email').style.display = 'none';
+  document.getElementById('panel-empty').style.display = 'flex';
+  document.getElementById('panel-analisis').style.maxHeight = '0';
+}
+
+function abrirEmail() {
+  document.getElementById('panel-empty').style.display  = 'none';
+  document.getElementById('panel-email').style.display  = 'flex';
+  document.getElementById('panel-email').style.flexDirection = 'column';
+  /* Resetear análisis */
+  clasifActual = null;
+  document.getElementById('btn-phishing').style.background = 'rgba(13,43,94,0.3)';
+  document.getElementById('btn-legit').style.background    = 'rgba(13,43,94,0.3)';
+  document.getElementById('justificacion').value = '';
+  if (analisisOpen) toggleAnalysis();
+  renderIOC();
+}
+
+function renderIOC() { /* no usado - reemplazado por detector Python */ }
+
+function resetTerminal() {
+  document.getElementById('py-output').innerHTML = '';
+  document.getElementById('py-cursor').style.display = 'inline-block';
+  var btn = document.getElementById('btn-ejecutar');
+  btn.disabled = false;
+  btn.innerHTML = '<i class="fas fa-play"></i> Ejecutar análisis automático';
+  btn.style.background = 'linear-gradient(135deg,#1a4a1a,#276749)';
+  btn.style.color = '#68D391';
+  clasifActual = null;
+  detectorEjecutado = false;
+  document.getElementById('btn-phishing').style.background = 'rgba(13,43,94,0.3)';
+  document.getElementById('btn-phishing').style.borderColor = 'rgba(229,62,62,0.35)';
+  document.getElementById('btn-phishing').style.boxShadow = '';
+  document.getElementById('btn-phishing').innerHTML = '<i class="fas fa-skull-crossbones"></i> Phishing / Malicioso';
+  document.getElementById('btn-legit').style.background    = 'rgba(13,43,94,0.3)';
+  document.getElementById('btn-legit').style.borderColor   = 'rgba(61,170,61,0.3)';
+}
+
+function toggleAnalysis() {
+  analisisOpen = !analisisOpen;
+  var panel = document.getElementById('panel-analisis');
+  var label = document.getElementById('btn-analisis-label');
+  panel.style.maxHeight = analisisOpen ? '700px' : '0';
+  label.textContent = analisisOpen ? 'Cerrar herramienta de análisis' : 'Abrir herramienta de análisis';
+  if (analisisOpen) resetTerminal();
+}
+
+function selectClasif(esPhishing) {
+  clasifActual = esPhishing;
+  document.getElementById('btn-phishing').style.background =
+    esPhishing ? 'rgba(229,62,62,0.18)' : 'rgba(13,43,94,0.3)';
+  document.getElementById('btn-phishing').style.borderColor =
+    esPhishing ? 'var(--red)' : 'rgba(229,62,62,0.35)';
+  document.getElementById('btn-legit').style.background =
+    !esPhishing ? 'rgba(61,170,61,0.15)' : 'rgba(13,43,94,0.3)';
+  document.getElementById('btn-legit').style.borderColor =
+    !esPhishing ? 'var(--green)' : 'rgba(61,170,61,0.3)';
+}
+
+function urlWarning(e) {
+  e.preventDefault();
+  var tip = document.getElementById('url-tooltip');
+  tip.style.display = 'block';
+  tip.style.left    = (e.clientX + 10) + 'px';
+  tip.style.top     = (e.clientY - 70) + 'px';
+  setTimeout(function() { tip.style.display = 'none'; }, 3000);
+}
+
+/* ── SIMULACIÓN DEL DETECTOR PYTHON ── */
+var detectorEjecutado = false;
+
+var SECUENCIA_TERMINAL = [
+  { delay: 0,    color: '#555',    text: '$ python detector_phishing.py\n' },
+  { delay: 300,  color: '#2AB8D4', text: '\u26d4  SISTEMA AVANZADO DE DETECCIÓN DE PHISHING\n' },
+  { delay: 400,  color: '#555',    text: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n' },
+  { delay: 600,  color: '#c8c8c8', text: '\n\uD83D\uDD0D ANALIZANDO CORREO SOSPECHOSO...\n' },
+  { delay: 800,  color: '#555',    text: '\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n' },
+  { delay: 1000, color: '#888',    text: '[1/7] Verificando remitente...\n' },
+  { delay: 1600, color: '#FC8181', text: '\u26A0\uFE0F  Remitente desconocido\n' },
+  { delay: 1700, color: '#999',    text: "   \u2192 soporte@nexora-seguro.net no es dominio oficial (nexora.com)\n" },
+  { delay: 1800, color: '#ECC94B', text: '   \uD83C\uDFAF +1 punto\n\n' },
+  { delay: 2200, color: '#888',    text: '[2/7] Extrayendo y verificando enlaces...\n' },
+  { delay: 2800, color: '#FC8181', text: '\u26A0\uFE0F  Enlace sospechoso detectado\n' },
+  { delay: 2900, color: '#999',    text: '   \u2192 http://nexora-verificacion.xyz/secure/login\n' },
+  { delay: 3000, color: '#999',    text: '   \u2192 No usa HTTPS | Palabras phishing: "secure", "login"\n' },
+  { delay: 3100, color: '#ECC94B', text: '   \uD83C\uDFAF +2 puntos\n\n' },
+  { delay: 3500, color: '#888',    text: '[3/7] Analizando lenguaje de urgencia y amenazas...\n' },
+  { delay: 4100, color: '#FC8181', text: '\u26A0\uFE0F  Urgencia o amenaza detectada\n' },
+  { delay: 4200, color: '#999',    text: '   \u2192 Lenguaje de presión: "2 horas", "bloquead", "suspendid"\n' },
+  { delay: 4300, color: '#ECC94B', text: '   \uD83C\uDFAF +2 puntos\n\n' },
+  { delay: 4700, color: '#888',    text: '[4/7] Verificando solicitud de datos sensibles...\n' },
+  { delay: 5300, color: '#FC8181', text: '\u26A0\uFE0F  Solicitud de datos sensibles\n' },
+  { delay: 5400, color: '#999',    text: '   \u2192 Piden: "credenciales de acceso", "token"\n' },
+  { delay: 5500, color: '#ECC94B', text: '   \uD83C\uDFAF +2 puntos\n\n' },
+  { delay: 5900, color: '#888',    text: '[5/7] Revisando ortografía y consistencia...\n' },
+  { delay: 6400, color: '#68D391', text: '\u2713  Sin errores ortográficos críticos\n\n' },
+  { delay: 6700, color: '#888',    text: '[6/7] Verificando adjuntos peligrosos...\n' },
+  { delay: 7200, color: '#68D391', text: '\u2713  Sin adjuntos detectados\n\n' },
+  { delay: 7500, color: '#888',    text: '[7/7] Verificando suplantación de marca...\n' },
+  { delay: 8100, color: '#FC8181', text: '\u26A0\uFE0F  Suplantación de identidad detectada\n' },
+  { delay: 8200, color: '#999',    text: '   \u2192 Suplantación de "Nexora" con dominio falso: nexora-seguro.net\n' },
+  { delay: 8300, color: '#ECC94B', text: '   \uD83C\uDFAF +2 puntos\n\n' },
+  { delay: 8700, color: '#555',    text: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n' },
+  { delay: 8900, color: '#c8c8c8', text: '\uD83D\uDCCA RESULTADOS DEL ANÁLISIS\n' },
+  { delay: 9000, color: '#555',    text: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n' },
+  { delay: 9200, color: '#c8c8c8', text: '\uD83D\uDCC8 PUNTAJE TOTAL: 9/10 (90.0%)\n\n' },
+  { delay: 9500, color: '#FF4444', text: '\uD83D\uDD34 ALTO RIESGO DE PHISHING \u2014 NO CONFIAR\n' },
+  { delay: 9600, color: '#555',    text: '\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n\n' },
+  { delay: 9900, color: '#2AB8D4', text: '\u2705 Análisis completado. Clasificación: PHISHING\n' },
+];
+
+function ejecutarDetector() {
+  var btn      = document.getElementById('btn-ejecutar');
+  var output   = document.getElementById('py-output');
+  var terminal = document.getElementById('py-terminal');
+  var cursor   = document.getElementById('py-cursor');
+
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Ejecutando...';
+  output.innerHTML = '';
+  cursor.style.display = 'inline-block';
+
+  SECUENCIA_TERMINAL.forEach(function(step) {
+    setTimeout(function() {
+      var span = document.createElement('span');
+      span.style.color = step.color;
+      span.textContent = step.text;
+      output.appendChild(span);
+      terminal.scrollTop = terminal.scrollHeight;
+    }, step.delay);
+  });
+
+  var totalTime = SECUENCIA_TERMINAL[SECUENCIA_TERMINAL.length - 1].delay + 700;
+  setTimeout(function() {
+    cursor.style.display = 'none';
+    detectorEjecutado = true;
+    btn.innerHTML = '<i class="fas fa-check"></i> Análisis completado';
+    btn.style.background = 'linear-gradient(135deg,#0a2a0a,#1a5a1a)';
+    btn.style.color = '#68D391';
+    selectClasif(true);
+    var bphish = document.getElementById('btn-phishing');
+    bphish.style.boxShadow = '0 0 22px rgba(229,62,62,0.45)';
+    bphish.innerHTML = '<i class="fas fa-skull-crossbones"></i> Phishing / Malicioso ← Detectado por Python';
+    setTimeout(function() { bphish.style.boxShadow = ''; }, 3500);
+  }, totalTime);
+}
+
+function enviarAnalisis() {
+  if (clasifActual === null) {
+    alert('Primero clasifica el mensaje o ejecuta el análisis automático.');
+    return;
+  }
+  var correcto = (clasifActual === true);
+  var score    = detectorEjecutado ? 95 : (correcto ? 60 : 0);
+  var overlay  = document.getElementById('resultado-overlay');
+
+  document.getElementById('res-icon').textContent  = correcto ? '\u2705' : '\u274C';
+  document.getElementById('res-titulo').textContent = correcto ? '\u00A1Clasificación correcta!' : 'Clasificación incorrecta';
+  document.getElementById('res-titulo').style.color = correcto ? 'var(--green)' : 'var(--red)';
+  document.getElementById('res-score').textContent  = score + ' / 100';
+  document.getElementById('res-explicacion').innerHTML = detectorEjecutado
+    ? '<strong style="color:var(--cyan)">El detector Python confirmó:</strong> Este correo es PHISHING con 90% de certeza (9/10 puntos). Detectó 5 indicadores automáticamente: remitente falso, URL HTTP maliciosa, urgencia artificial, solicitud de credenciales y suplantación de dominio.'
+    : 'Este correo es PHISHING. El atacante suplantó a Nexora usando el dominio falso "nexora-seguro.net". Ejecuta el análisis automático para ver el diagnóstico completo del detector Python.';
+
+  var lista = document.getElementById('res-indicadores');
+  lista.innerHTML = '';
+  var indicadores = [
+    { texto: 'Remitente falso: soporte@nexora-seguro.net ≠ nexora.com',         ok: true },
+    { texto: 'URL maliciosa HTTP: nexora-verificacion.xyz/secure/login',         ok: true },
+    { texto: 'Urgencia artificial: "2 HORAS", "suspendida", "bloqueada"',        ok: true },
+    { texto: 'Solicitud de credenciales y token por enlace externo',             ok: true },
+    { texto: 'Suplantación de marca Nexora con dominio typosquatting',           ok: true },
+    { texto: 'Teléfono español (+34) incongruente con empresa mexicana',         ok: detectorEjecutado },
+    { texto: 'Sin HTTPS en enlace de supuesta "verificación segura"',            ok: detectorEjecutado },
+  ];
+  indicadores.forEach(function(ind) {
+    var div = document.createElement('div');
+    div.style.cssText = 'display:flex;align-items:flex-start;gap:9px;font-size:0.79rem;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.04);line-height:1.4';
+    div.innerHTML = '<span style="flex-shrink:0;color:' + (ind.ok ? 'var(--green)' : 'var(--muted)') + '">' +
+      (ind.ok ? '✓' : '○') + '</span><span style="color:' + (ind.ok ? 'var(--light)' : 'var(--muted)') + '">' + ind.texto + '</span>';
+    lista.appendChild(div);
+  });
+  overlay.style.display = 'flex';
+}
+
+function cerrarResultado() {
+  document.getElementById('resultado-overlay').style.display = 'none';
+  resetTerminal();
+}
+
+
+/* ── BANNER FLOTANTE ── */
+(function() {
+  var banner = document.getElementById('soc-banner');
+  var closeX = document.getElementById('soc-banner-x');
+  var gone   = false;
+  window.addEventListener('scroll', function() {
+    if (gone) return;
+    banner.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+  closeX.addEventListener('click', function(e) {
+    e.stopPropagation(); gone = true; banner.classList.remove('visible');
+  });
+})();
+</script>
+
+<!-- ═══════════════════════════════════════
+     SCRIPT ORIGINAL DE NEXORA
+═══════════════════════════════════════ -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+
+  /* 1. Menú móvil */
+  var navbar   = document.querySelector('.navbar');
+  var navLinks = document.querySelector('.nav-links');
+  var menuBtn  = document.createElement('button');
+  menuBtn.className = 'mobile-menu-btn';
+  menuBtn.innerHTML = '<i class="fas fa-bars" aria-hidden="true"></i>';
+  menuBtn.setAttribute('aria-label', 'Abrir menú');
+  menuBtn.setAttribute('aria-expanded', 'false');
+  navbar.appendChild(menuBtn);
+  var menuOpen = false;
+  function toggleMenu(open) {
+    menuOpen = open;
+    navLinks.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.innerHTML = open
+      ? '<i class="fas fa-times" aria-hidden="true"></i>'
+      : '<i class="fas fa-bars"  aria-hidden="true"></i>';
+  }
+  menuBtn.addEventListener('click', function() { toggleMenu(!menuOpen); });
+  window.addEventListener('resize', function() { if (window.innerWidth > 800 && menuOpen) toggleMenu(false); });
+
+  /* 2. Scroll suave */
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+      var t = this.getAttribute('href');
+      if (t === '#' || t === '#!') return;
+      var el = document.querySelector(t);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); if (menuOpen && window.innerWidth <= 800) toggleMenu(false); }
+    });
+  });
+
+  /* 3. Nav activo */
+  var sections = document.querySelectorAll('section[id]');
+  var navItems = document.querySelectorAll('.nav-links a[href^="#"]');
+  function updateActiveNav() {
+    var cur = ''; var sp = window.scrollY + 160;
+    sections.forEach(function(s) { if (sp >= s.offsetTop && sp < s.offsetTop + s.clientHeight) cur = s.id; });
+    navItems.forEach(function(l) {
+      l.classList.remove('active-nav');
+      var h = l.getAttribute('href').substring(1);
+      if (h === cur || (!cur && l.getAttribute('href') === '#')) l.classList.add('active-nav');
+    });
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true }); updateActiveNav();
+
+  /* 4. Contador animado */
+  var statNums = document.querySelectorAll('.stat-number'); var animated = false;
+  function animateNumbers() {
+    if (animated) return; animated = true;
+    statNums.forEach(function(stat) {
+      var text = stat.innerText; var raw = parseInt(text.replace(/[^0-9]/g,''),10); var suf = text.replace(/[0-9]/g,'');
+      if (isNaN(raw)) return;
+      var cur = 0; var inc = raw / 50;
+      var tick = function() { cur += inc; if (cur < raw) { stat.innerText = Math.floor(cur) + suf; requestAnimationFrame(tick); } else { stat.innerText = raw + suf; } };
+      tick();
+    });
+  }
+  var about = document.querySelector('#nosotros');
+  if (about) { var obs = new IntersectionObserver(function(e) { if (e[0].isIntersecting) { animateNumbers(); obs.disconnect(); } },{ threshold: 0.4 }); obs.observe(about); }
+
+  /* 5. Typing hero */
+  var hs = document.querySelector('.hero-subhead');
+  if (hs && !hs.hasAttribute('data-typed')) {
+    hs.setAttribute('data-typed','true'); var orig = hs.textContent; hs.textContent = ''; var i = 0;
+    var iv = setInterval(function() { if (i < orig.length) { hs.textContent += orig[i++]; } else clearInterval(iv); }, 16);
+  }
+
+  /* 6. Scroll to top */
+  var scrollBtn = document.createElement('button');
+  scrollBtn.className = 'scroll-top-btn';
+  scrollBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+  scrollBtn.setAttribute('aria-label','Volver arriba');
+  document.body.appendChild(scrollBtn);
+  scrollBtn.addEventListener('click', function() { window.scrollTo({ top:0, behavior:'smooth' }); });
+  window.addEventListener('scroll', function() { scrollBtn.classList.toggle('visible', window.scrollY > 300); },{ passive:true });
+
+  /* 7. Modal demo de Nexora */
+  function showDemoModal(msg) {
+    document.querySelector('.nexora-modal')?.remove();
+    var modal = document.createElement('div'); modal.className = 'nexora-modal';
+    modal.innerHTML = '<div class="nexora-modal__box"><i class="fas fa-rocket nexora-modal__icon"></i><h3 class="nexora-modal__title">Nexora</h3><p class="nexora-modal__body">' + msg + '<small class="nexora-modal__note">Por ahora es una simulación.</small></p><button class="nexora-modal__close" id="closeModalBtn">Entendido</button></div>';
+    document.body.appendChild(modal);
+    requestAnimationFrame(function() { modal.classList.add('visible'); });
+    var close = function() { modal.classList.remove('visible'); modal.addEventListener('transitionend', function() { modal.remove(); },{ once:true }); };
+    modal.querySelector('#closeModalBtn').addEventListener('click', close);
+    modal.addEventListener('click', function(e) { if (e.target === modal) close(); });
+    document.addEventListener('keydown', function esc(e) { if (e.key==='Escape') { close(); document.removeEventListener('keydown', esc); } });
+  }
+  var ctaBtn = document.querySelector('.btn-cta');
+  if (ctaBtn) ctaBtn.addEventListener('click', function(e) { e.preventDefault(); showDemoModal('¡Gracias por tu interés! Un especialista de Nexora se pondrá en contacto.'); });
+  document.querySelectorAll('.btn-primary, .btn-secondary').forEach(function(btn) {
+    if (btn.classList.contains('btn-cta')) return;
+    btn.addEventListener('click', function(e) {
+      var kw = ['Explorar','Conoce','Solicitar','Contáctanos'];
+      if (kw.some(function(k) { return btn.innerText.includes(k); })) { e.preventDefault(); showDemoModal('Descubre cómo Nexora puede proteger tu empresa.'); }
+    });
+  });
+
+  /* 8. Fade-up en tarjetas */
+  var cards   = document.querySelectorAll('.service-card, .testimonial');
+  var fadeObs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) { if (entry.isIntersecting) { entry.target.classList.add('visible'); fadeObs.unobserve(entry.target); } });
+  },{ threshold:0.1, rootMargin:'0px 0px -40px 0px' });
+  cards.forEach(function(c) { fadeObs.observe(c); });
+
+  /* 9. Tooltips sociales */
+  var platforms = { 'linkedin-in':'LinkedIn','twitter':'Twitter','instagram':'Instagram','github':'GitHub' };
+  document.querySelectorAll('.social-icons a').forEach(function(icon) {
+    icon.addEventListener('mouseenter', function() {
+      var iconEl = icon.querySelector('i'); if (!iconEl) return;
+      var cls = Array.from(iconEl.classList).find(function(c) { return c.startsWith('fa-') && c !== 'fa-brands'; });
+      var label = cls ? (platforms[cls.replace('fa-','')] || cls.replace('fa-','').toUpperCase()) : '';
+      if (!label) return;
+      var tip = document.createElement('span'); tip.className = 'social-tooltip'; tip.innerText = label;
+      icon.style.position = 'relative'; icon.appendChild(tip);
+      tip.addEventListener('animationend', function() { tip.remove(); });
+    });
+  });
+
+  console.log('%cNexora · Soluciones Tecnológicas ✓','color:#2AB8D4;font-weight:bold;font-size:13px;');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- CORRECCIÓN 9: Añadida meta description para SEO -->
+  <meta name="description" content="Nexora: ciberseguridad, soporte técnico, software a medida y cloud para empresas que necesitan tecnología confiable y protegida.">
+  <title>Nexora | Tecnología, Ciberseguridad y Soporte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- NAVEGACIÓN -->
+  <!-- CORRECCIÓN 5: Añadido aria-label para accesibilidad -->
+  <nav class="navbar" aria-label="Navegación principal">
+    <a href="#" class="logo-link">
+      <!-- CORRECCIÓN 1: Corregido nombre de imagen (era logo.png.png) -->
+      <img src="logo.png" alt="Nexora Soluciones Tecnológicas" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#testimonios">Clientes</a></li>
+      <!-- CORRECCIÓN 4: Cambiado href="#" a "#!" para evitar scroll al top -->
+      <li><a href="#!" class="btn-outline-brand">Portal <i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge-line">
+        <span class="tech-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i> Seguridad, tecnología y soporte — todo en uno</span>
+      </div>
+      <h1>Protegemos y potenciamos tu empresa <span class="hero-accent">digital</span></h1>
+      <p class="hero-subhead">En Nexora combinamos ciberseguridad avanzada, soporte técnico confiable, desarrollo de software y soluciones en la nube para que tu negocio opere sin interrupciones.</p>
+      <div class="hero-buttons">
+        <a href="#servicios" class="btn-primary">Explorar soluciones <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <a href="#contacto" class="btn-secondary">Contáctanos →</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="section">
+  <div class="container">
+    <h2 class="section-title">Nuestros servicios</h2>
+    <p class="section-sub">Ciberseguridad, soporte técnico, desarrollo y nube — todo lo que tu empresa necesita para crecer segura.</p>
+    <div class="cards-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+        <h3>Ciberseguridad</h3>
+        <p>Protección de redes, auditorías de seguridad, respuesta ante incidentes y cumplimiento normativo para blindar tu empresa.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-headset" aria-hidden="true"></i></div>
+        <h3>Soporte Técnico</h3>
+        <p>Mesa de ayuda 24/7, mantenimiento preventivo y correctivo, gestión de infraestructura y atención remota o en sitio.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+        <h3>Software a medida</h3>
+        <p>Aplicaciones web, móviles y backend robusto. Tecnología de punta con arquitectura escalable y segura desde el diseño.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></div>
+        <h3>Cloud & DevOps</h3>
+        <p>Migración a la nube, CI/CD, infraestructura como código. Eficiencia, disponibilidad y seguridad al máximo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS + ESTADÍSTICAS -->
+<!-- CORRECCIÓN 8: Eliminado style inline de padding-top, mover al CSS como .section--no-top-padding -->
+<section id="nosotros" class="section section--no-top-padding">
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-text">
+        <span class="tech-badge about-badge"><i class="fas fa-users" aria-hidden="true"></i> Quiénes somos</span>
+        <h2>Somos Nexora: <span class="hero-accent">tecnología con propósito</span></h2>
+        <p>Nacimos para que las empresas operen con confianza en el mundo digital. Combinamos experiencia en ciberseguridad, soporte técnico especializado y desarrollo de software para ofrecer soluciones completas y confiables.</p>
+        <ul class="feature-list">
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> +35 proyectos exitosos en 4 países</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> Equipo certificado en ciberseguridad, AWS y Azure</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> 98% de satisfacción de clientes</li>
+          <li><i class="fas fa-check-circle" aria-hidden="true"></i> Soporte técnico 24/7 y respuesta ante incidentes</li>
+        </ul>
+        <a href="#!" class="btn-primary btn-team">Conoce nuestro equipo →</a>
+      </div>
+      <!-- CORRECCIÓN 8: Eliminados styles inline de margin-bottom, mover al CSS -->
+      <div class="about-stats glass-card">
+        <div class="stat-item">
+          <div class="stat-number">5+</div>
+          <div>años de innovación</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">120+</div>
+          <div>soluciones entregadas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">94%</div>
+          <div>clientes recurrentes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="section">
+  <div class="container">
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <p class="section-sub">Empresas que confiaron en Nexora para operar con seguridad y sin interrupciones.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"Tras un intento de ataque a nuestra red, Nexora respondió en minutos. Su equipo de ciberseguridad nos protegió y reforzó toda nuestra infraestructura. Hoy operamos sin miedo."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">MC</div>
+          <div><strong>Mariana Castro</strong><br><span>Directora de TI, TechGroup</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"El soporte técnico de Nexora es excepcional. Disponibles 24/7, resuelven cualquier problema con rapidez y profesionalismo. Nunca hemos tenido más de una hora de inactividad."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">JR</div>
+          <div><strong>Javier Ríos</strong><br><span>CEO, LogiSmart</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <i class="fas fa-quote-left" aria-hidden="true"></i>
+        <p>"Nexora migró nuestra infraestructura a la nube y a la vez implementó un esquema de seguridad robusto. Ahora tenemos escalabilidad y tranquilidad al mismo tiempo."</p>
+        <div class="client-info">
+          <div class="client-avatar" aria-hidden="true">LD</div>
+          <div><strong>Laura Duarte</strong><br><span>CTO, FinConnect</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<!-- CORRECCIÓN 4: Añadido id="contacto" para que el enlace del hero funcione -->
+<div class="container" id="contacto">
+  <div class="cta-section">
+    <h2>¿Tu empresa está realmente protegida?</h2>
+    <p class="cta-sub">Hablemos sobre tus riesgos y necesidades. Diseñamos juntos una estrategia de seguridad y soporte a la medida de tu negocio.</p>
+    <a href="#!" class="btn-cta">Solicitar diagnóstico gratuito <i class="fas fa-shield-halved" aria-hidden="true"></i></a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<!-- CORRECCIÓN 6: Añadido aria-label para accesibilidad -->
+<footer aria-label="Pie de página">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <!-- CORRECCIÓN 2 y 3: Corregido src con nombre semántico (era Screenshot_2026-05-02_003545.png) -->
+        <img src="logo-footer.png" alt="Nexora Soluciones Tecnológicas" class="footer-logo">
+        <p class="footer-tagline">Seguridad, soporte y tecnología para que tu empresa opere sin interrupciones.</p>
+        <div class="social-icons">
+          <a href="#!" aria-label="LinkedIn de Nexora"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="Twitter de Nexora"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="Instagram de Nexora"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#!" aria-label="GitHub de Nexora"><i class="fab fa-github" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explora</h4>
+        <p><a href="#">Inicio</a></p>
+        <p><a href="#servicios">Servicios</a></p>
+        <p><a href="#nosotros">Nosotros</a></p>
+        <p><a href="#testimonios">Clientes</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <p><a href="#!">Privacidad</a></p>
+        <p><a href="#!">Términos</a></p>
+        <p><a href="#!">Cookies</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> hola@nexora.com</p>
+        <p><i class="fas fa-phone-alt" aria-hidden="true"></i> +52 55 1234 5678</p>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Ciudad de México / Madrid</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <!-- CORRECCIÓN 7: Año actualizado a 2026 -->
+      <p>&copy; 2026 Nexora Soluciones Tecnológicas — Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CORRECCIÓN 10: Añadido defer para no bloquear el renderizado del DOM -->
+<script src="script.js" defer></script>
+</body>
+</html>
